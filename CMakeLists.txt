@@ -1,0 +1,14 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(QGitTest_1229 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(QGitTest_1229 main.cpp)
+
+include(GNUInstallDirs)
+install(TARGETS QGitTest_1229
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)
